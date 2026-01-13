@@ -81,7 +81,9 @@ Understanding file formats helps you:
 - Inspect raw data
 - Validate data structure
 - Prepare data for numerical analysis
+  
 ---
+
 ## 3. Introduction to NumPy Arrays
 
 NumPy is a core library for numerical computing in Python.
@@ -91,7 +93,9 @@ Unlike Python lists, NumPy arrays:
 - Store data more efficiently
 - Support fast, vectorised operations
 - Are optimised for mathematical computation
+  
 ---
+
 ### NumPy vs Python Lists (Conceptual Model)
 
 ```mermaid
@@ -126,6 +130,7 @@ Compared to Python loops, vectorised code is:
 - Less error-prone  
 
 This is especially important when working with large datasets, where performance and clarity directly impact analytical efficiency.
+
 ---
 
 ## 🤖 LLM Checkpoint — Understanding NumPy Performance (Optional)
