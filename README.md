@@ -1,69 +1,68 @@
-# Module Name
+# Module 4 — File Formats and Data I/O
 
-**Session Time:** # minutes
+## Module Overview
 
----
+In this module, you will learn how data moves **into and out of Python**.
 
-## Prerequisites
-* Pre-req here
-* Pre-req here
-* Please put n/a if none are needed
+You’ll work with common file formats used in real-world analytics projects and practise reading, writing, and combining datasets in a **reproducible and memory-aware way**. You’ll also begin using **NumPy** for efficient numerical computing, applying vectorised operations to improve performance when working with array-based data.
 
----
-
-## Table of Contents 
-
-1. Title of Section - link directly
-2. Title of Section - link directly
-3. Title of Section - link directly
-4. etc.
+These skills are essential for building reliable, scalable data analysis workflows.
 
 ---
 
 ## Learning Objectives
 
-By the end of this module, you'll be able to:
-- Learning objectives #1
-- Learning objective #2
-- etc.
+By the end of this module, you will be able to:
+
+- Load and save data using common file formats such as CSV, JSON, and NumPy arrays
+- Use NumPy arrays for numerical computation and vectorised operations
+- Compare Python lists and NumPy arrays for performance and use cases
+- Combine file-based data loading with efficient numerical processing
+- Apply best practices for reproducible data input/output workflows
 
 ---
 
-## What You Will Learn 
+## Session Breakdown
 
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs.
-
----
-
-## Theory Section Title
-
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs. 
-
----
-
-## Theory Section Title
-
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs. 
+| Segment | Topic | Duration (minutes) |
+|-------|------|--------------------|
+| 1 | Understanding Data I/O and File Formats | 25 |
+| 2 | Working with CSV and JSON Data | 30 |
+| 3 | Introduction to NumPy Arrays | 30 |
+| 4 | Vectorised Operations and Performance | 25 |
+| 5 | Lab: Loading and Processing Data with NumPy | 40 |
+| 6 | Wrap-Up and Reflection | 10 |
 
 ---
 
-## Theory Section Title
+## 1. Understanding Data I/O and File Formats
 
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs. 
+Data analysis begins with **reading data from files** and ends with **writing results back to disk**.
+
+Common file formats you’ll encounter include:
+
+- **CSV** — simple, tabular data
+- **JSON** — structured, nested data
+- **NumPy binary formats** — efficient storage for numerical arrays
+
+Choosing the right format depends on:
+- Data size
+- Structure
+- Performance requirements
+- Reproducibility needs
 
 ---
 
-## Wrap-Up Reflection 
-- Reflection question #1
-- Reflection question #2
-- Reflection question #3
+## 2. Working with CSV and JSON Data
 
----
+Python provides multiple ways to read and write structured data.
 
-## Resources 
+### Reading a CSV file
+```python
+import csv
 
-- Include links to important resources the learners can reference
-- Link
-- Link
-- Link
-- etc. 
+with open("data.csv", newline="") as file:
+    reader = csv.reader(file)
+    for row in reader:
+        print(row)
+
