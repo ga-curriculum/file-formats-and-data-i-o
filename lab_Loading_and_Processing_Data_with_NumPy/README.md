@@ -155,6 +155,9 @@ Your final submission should include:
 - A clean and reproducible project structure
 - A GitHub repository containing all files
 
+This lab prepares you for the next module, where you will work with larger datasets and higher-level data manipulation tools.
+
+
 ---
 
 ## Additional Resources
