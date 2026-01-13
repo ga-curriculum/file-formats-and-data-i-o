@@ -86,7 +86,7 @@ Understanding file formats helps you:
 
 ## 3. Introduction to NumPy Arrays
 
-NumPy is a core library for numerical computing in Python.
+NumPy is a core library for numerical computing in Python and is widely used in data analytics, data science, and machine learning workflows.
 
 Unlike Python lists, NumPy arrays:
 
@@ -95,6 +95,8 @@ Unlike Python lists, NumPy arrays:
 - Are optimised for mathematical computation
   
 ---
+
+The diagram below illustrates the key conceptual difference between working with Python lists and NumPy arrays.
 
 ### NumPy vs Python Lists (Conceptual Model)
 
@@ -113,7 +115,7 @@ flowchart LR
   G --> H
 ```
 ---
-# 4. Vectorised Operations and Performance
+## 4. Vectorised Operations and Performance
 
 Vectorised operations allow NumPy to apply calculations to entire arrays at once, without explicit loops.
 
