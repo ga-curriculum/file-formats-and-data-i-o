@@ -50,6 +50,8 @@ Place the provided starter notebook into the `notebooks/` folder.
 
 ## 2. Loading Data from Files
 
+You may use either the Python standard library (`csv`, `json`) or NumPy where appropriate.
+
 Inside your notebook:
 
 - Load a CSV file from the `data/raw/` folder
