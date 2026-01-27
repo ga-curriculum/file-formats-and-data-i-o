@@ -1,81 +1,186 @@
-# **Module Name: Instructor Guide**
+**Module 4 — Instructor Guide**
+===============================
 
-**Module Time:** # minutes
+**File Formats and Data I/O**
 
----
+**Module Time:** 120 minutes (incl. lab)
 
-**What This Module is About:**  
-One to two sentences explaining what this module is about. 
+**What This Module is About**
+-----------------------------
 
-**Core Objectives:**  
-- List
-- Objectives
-- Here
+This module introduces learners to how data moves **into and out of Python**, focusing on common file formats and reproducible data I/O workflows. It also establishes **NumPy** as a foundation for efficient numerical computing and performance-aware analysis.
 
-**Must-Hit Topics:**  
-- Key
-- Topics
-- To
-- Cover
+**Core Objectives**
 
----
+*   Understand common data file formats used in analytics projects
+    
+*   Read and write CSV, JSON, and NumPy array files in Python
+    
+*   Explain when and why to use NumPy arrays instead of Python lists
+    
+*   Apply vectorised operations for performance and clarity
+    
+*   Follow reproducible project structures for data I/O
+    
 
-## 1. **Section 1 Title Here**
-**(Time: ~# minutes)**
+**Must-Hit Topics**
 
--   **Purpose:** One sentence about why this section matters. 
+*   CSV vs JSON vs NumPy binary formats
+    
+*   Reading and writing data safely
+    
+*   NumPy arrays and vectorisation
+    
+*   Performance implications of loops vs arrays
+    
+*   Reproducible folder structures
+    
 
--   **Talking Points:**
-    -   List key talking points here
-    -   List key talking points here
-    -   List key talking points here
+1\. **Understanding Data I/O and File Formats**
+-----------------------------------------------
 
--   **Teaching Tips:**
-    -   List teach tips here   
+**(Time: ~20 minutes)**
 
----
+*   **Purpose:**Establish why file formats and I/O decisions matter in real-world analytics workflows.
+    
+*   **Talking Points:**
+    
+    *   Data analysis starts with reading data and ends with writing results
+        
+    *   CSV, JSON, and NumPy formats serve different use cases
+        
+    *   Trade-offs between simplicity, structure, and performance
+        
+    *   Importance of reproducibility and transparency
+        
+*   **Teaching Tips:**
+    
+    *   Ask learners where data usually comes from in their work
+        
+    *   Emphasise that “file choice is a design decision”
+        
+    *   Reinforce that no single format is always “best”
+        
 
-## 2. **Section 2 Title Here**
-**(Time: ~# minutes)**
+2\. **Working with CSV and JSON Data**
+--------------------------------------
 
--   **Purpose:** One sentence about why this section matters. 
+**(Time: ~20 minutes)**
 
--   **Talking Points:**
-    -   List key talking points here
-    -   List key talking points here
-    -   List key talking points here
+*   **Purpose:**Build comfort with loading and inspecting structured data from common formats.
+    
+*   **Talking Points:**
+    
+    *   CSV as flat, tabular data
+        
+    *   JSON as nested and structured data
+        
+    *   Reading data before analysing it
+        
+    *   Validating structure before computation
+        
+*   **Teaching Tips:**
+    
+    *   Encourage learners to print and inspect raw data
+        
+    *   Highlight how JSON structure affects downstream processing
+        
+    *   Reinforce separating data loading from analysis logic
+        
 
--   **Teaching Tips:**
-    -   List teach tips here   
+3\. **Introduction to NumPy Arrays**
+------------------------------------
 
----
+**(Time: ~20 minutes)**
 
-## 3. **Section 3 Title Here**
-**(Time: ~# minutes)**
+*   **Purpose:**Introduce NumPy as the backbone of numerical computing in Python.
+    
+*   **Talking Points:**
+    
+    *   Differences between Python lists and NumPy arrays
+        
+    *   Memory efficiency and data typing
+        
+    *   Why NumPy is foundational for pandas, SciPy, and ML libraries
+        
+    *   Concept of vectorised operations
+        
+*   **Teaching Tips:**
+    
+    *   Use simple numeric examples to contrast lists vs arrays
+        
+    *   Emphasise “arrays think in batches, not loops”
+        
+    *   Reinforce that NumPy is not just faster — it’s clearer
+        
 
--   **Purpose:** One sentence about why this section matters. 
+4\. **Vectorised Operations and Performance**
+---------------------------------------------
 
--   **Talking Points:**
-    -   List key talking points here
-    -   List key talking points here
-    -   List key talking points here
+**(Time: ~20 minutes)**
 
--   **Teaching Tips:**
-    -   List teach tips here   
+*   **Purpose:**Show how vectorisation improves performance and readability.
+    
+*   **Talking Points:**
+    
+    *   Loop-based vs vectorised computation
+        
+    *   Readability and error reduction
+        
+    *   Why performance matters at scale
+        
+    *   When optimisation becomes important
+        
+*   **Teaching Tips:**
+    
+    *   Avoid premature optimisation — focus on clarity first
+        
+    *   Frame vectorisation as a professional best practice
+        
+    *   Encourage learners to reason about performance, not memorise syntax
+        
 
-<!-- NOTE FOR LED: Please add more sections as needed. Delete this note when you're done. -->
+5\. **Lab: Loading and Processing Data with NumPy**
+---------------------------------------------------
 
----
+**(Time: ~30 minutes)**
 
-## **Wrap-Up Reflection**
-**(Time: ~2 minute)**
+*   **Purpose:**Apply file I/O and NumPy concepts in a hands-on, realistic workflow.
+    
+*   **Talking Points:**
+    
+    *   Loading data from CSV and JSON
+        
+    *   Converting data into NumPy arrays
+        
+    *   Applying vectorised calculations
+        
+    *   Saving processed outputs
+        
+    *   Maintaining a clean project structure
+        
+*   **Teaching Tips:**
+    
+    *   Remind learners to work cell by cell
+        
+    *   Encourage experimentation with array operations
+        
+    *   Reinforce reproducibility over “getting the right answer”
+        
 
--   **Key Takeaways:**
+**Wrap-Up Reflection**
+----------------------
 
-    -   Always include three key takeaways 
-    -   Always include three key takeaways 
-    -   Always include three key takeaways 
+**(Time: ~10 minutes)**
 
--   **Next Steps:** One sentence explaining what will happen next after this module is complete. (Do they go onto a lab, a new module of theory, etc.) 
-
----
+*   **Key Takeaways:**
+    
+    *   File formats shape how data is analysed and reused
+        
+    *   NumPy enables efficient, readable numerical computation
+        
+    *   Vectorised operations outperform loop-based approaches
+        
+    *   Reproducible I/O workflows are a professional standard
+        
+*   **Next Steps:**Learners will build on these skills in subsequent modules by applying NumPy-based workflows to statistical analysis and data visualisation.
