@@ -26,11 +26,11 @@ By the end of this module, you will be able to:
 
 | Segment | Topic | Duration (minutes) |
 |-------|------|--------------------|
-| 1 | Understanding Data I/O and File Formats | 25 |
-| 2 | Working with CSV and JSON Data | 30 |
-| 3 | Introduction to NumPy Arrays | 30 |
-| 4 | Vectorised Operations and Performance | 25 |
-| 5 | Lab: Loading and Processing Data with NumPy | 40 |
+| 1 | Understanding Data I/O and File Formats | 20 |
+| 2 | Working with CSV and JSON Data | 20 |
+| 3 | Introduction to NumPy Arrays | 20 |
+| 4 | Vectorised Operations and Performance | 20 |
+| 5 | Lab: Loading and Processing Data with NumPy | 30 |
 | 6 | Wrap-Up and Reflection | 10 |
 
 ---
