@@ -1,4 +1,4 @@
-# Lab — Loading and Processing Data with NumPy
+# Lab: Loading and Processing Data with NumPy
 
 ## Exercise Overview
 
