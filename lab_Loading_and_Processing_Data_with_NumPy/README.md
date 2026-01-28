@@ -4,7 +4,10 @@
 
 In this lab, you will practise loading data from common file formats and processing it efficiently using NumPy. You will work with CSV and JSON files, convert raw data into NumPy arrays, apply vectorised calculations, and save processed outputs back to disk.
 
-The goal is to strengthen your understanding of **data input/output workflows** and **numerical performance** while maintaining a clean, reproducible project structure.
+The goal is to strengthen your understanding of **data input/output workflows** and **numerical performance** while maintaining a clean, reproducible project structure. 
+
+> **Note:** This lab focuses on file input/output workflows and NumPy fundamentals, rather than complex data cleaning or analysis.
+
 
 ---
 
@@ -35,14 +38,22 @@ Run each code cell as you go to confirm your results.
 2. Inside the project, create the following structure:
 
 ```text
-project/
+lab_Loading_and_Processing_Data_with_NumPy/
 │
 ├── data/
 │   ├── raw/
+│   │   ├── sample_data.csv
+│   │   ├── sample_data.json
+│   │  
 │   └── processed/
+│       
+│
 ├── notebooks/
 │   └── file_formats_numpy.ipynb
-├── src/
+│
+├── solutions/
+│   └── module4_file_io_solution.ipynb
+│
 └── README.md
 ```
 Place the provided starter notebook into the `notebooks/` folder.
@@ -97,6 +108,8 @@ Using your NumPy arrays:
 - Save your processed NumPy data to the `data/processed/` folder
 - Use an appropriate file format (for example, `.npy` or `.csv`)
 - Ensure filenames clearly indicate that the data is processed
+
+For example, processed outputs may be saved as files such as `processed_data.npy` or `processed_data.csv`.
 
 ---
 
