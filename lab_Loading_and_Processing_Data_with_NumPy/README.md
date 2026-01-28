@@ -18,6 +18,7 @@ By completing this lab, you will:
 - Save processed data to appropriate output files
 - Organise your project using a reproducible folder structure
 - Prepare clean, analysis-ready data for later modules
+- Read from and write to external data files using reproducible, relative file paths.
 
 ---
 
@@ -134,6 +135,7 @@ git branch -M main
 git push -u origin main
 ```
 ---
+
 ## Tips for Success
 
 - Run cells frequently to catch issues early
@@ -156,7 +158,7 @@ Your final submission should include:
 - A GitHub repository containing all files
 
 This lab prepares you for the next module, where you will work with larger datasets and higher-level data manipulation tools.
-
+A completed lab includes a runnable notebook that reads from CSV and JSON files and writes validated outputs to disk.
 
 ---
 
